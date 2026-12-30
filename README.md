@@ -1,5 +1,9 @@
 # 🌾 Seasonal Agriculture Performance Analysis
 
+![Seasonal Agriculture Analysis — project cover](portfolio-cover.svg)
+
+[Developer portfolio](https://github.com/shreyashzatale-pro) · [All projects](https://github.com/shreyashzatale-pro?tab=repositories)
+
 ## 📌 Project Overview
 
 Seasonal Agriculture Performance Analysis is a Data Analytics project that studies how agricultural performance varies across different crop seasons in India.
